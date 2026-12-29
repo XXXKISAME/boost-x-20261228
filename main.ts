@@ -1,3 +1,4 @@
+// Entry (validated).
 // Boost X entry (validated): validate the four post URLs, then copy POSTS.json to output.
 import { copyFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
